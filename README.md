@@ -1,6 +1,7 @@
 # eggr HaxBall room bot
 
 A standalone, basic edition of the room bot built for eggr, a HaxBall project with custom player positions and a career mode. This edition runs a single room using the Classic stadium and standard HaxBall physics. It requires no player accounts or database, and room state lives in memory.
+You can check out the full version here: eggrhaxball.com | (It's in Turkish currently, but you can play through register: !kayit <password>)
 
 ## Features
 
